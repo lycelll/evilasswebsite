@@ -33,19 +33,6 @@ p {
   font-family: 'MSW98UI';
 }
 
-.twitch .twitch-video {
-  padding-top: 56.25%;
-  position: relative;
-  height: 0;
-}
-
-.twitch .twitch-video iframe {
-  position: absolute;
-  width: 50%;
-  height: 50%;
-  top: 0;
-}
-
 
 @font-face {
   font-family: "MSW98UI";
