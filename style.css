@@ -33,14 +33,6 @@ p {
   font-family: 'MSW98UI';
 }
 
-#twitch-player {
-  margin-left: auto;
-  margin-right: 24px; /* outer gap from the right edge of the screen */
-  padding-right: 24px; /* inner padding inside the container */
-  width: fit-content;
-  max-width: 100%;
-}
-
 @font-face {
   font-family: "MSW98UI";
   src: url("css/fonts/MSW98UI-Regular.woff2") format("woff2"),
