@@ -34,11 +34,13 @@ p {
 }
 
 #twitch-embed {
-  position: absolute;
-  right: 80px;
+  position: fixed;
+  right: 24px;
   top: 50%;
   transform: translateY(-50%);
   z-index: 1000;
+  max-width: calc(100vw - 48px);
+  box-sizing: border-box;
 }
 
 @font-face {
