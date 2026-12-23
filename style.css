@@ -33,14 +33,6 @@ p {
   font-family: 'MSW98UI';
 }
 
-.topleft {
-  font-family: 'MSW98UI';
-  position: absolute;
-  top: 8px;
-  left: 16px;
-  font-size: 36px;
-  color: white;
-
 @font-face {
   font-family: "MSW98UI";
   src: url("css/fonts/MSW98UI-Regular.woff2") format("woff2"),
