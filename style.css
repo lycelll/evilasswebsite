@@ -13,7 +13,6 @@ body {
     background-repeat: no-repeat;
     /* background-position: center; */
     background-color: var(--main-bg-color);
-    font-family: 'Trebuchet MS', Arial, sans-serif;
     margin: 0;
     padding: 0;
     overflow-x: hidden;
