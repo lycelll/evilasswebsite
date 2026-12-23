@@ -1,1 +1,53 @@
+:root {
+    --main-bg-color: #ffffff;
+    --primary-color: #000000;
+    --secondary-color: #313131;
+}
 
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-size: 100% auto;
+    background-repeat: no-repeat;
+    /* background-position: center; */
+    background-color: var(--main-bg-color);
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: row;
+    
+}
+
+.home {
+    flex: 1;
+    position: relative;
+    height: 100vh;
+}
+
+.home-container {
+    text-align: center;
+    margin: 0px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translateX(-50%) translateY(-50%);
+}
+
+.home-heading {
+    margin: 0.5em;
+    font-size: 64px;
+    text-align: center;
+    color: white;
+    text-shadow: 5px 5px #00000020;
+}
+
+.colored-text {
+    color:#006793;
+}
