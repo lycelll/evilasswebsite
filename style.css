@@ -36,11 +36,11 @@ p {
 #twitch-embed {
   position: fixed;
   right: 24px;
+  left: auto;
   top: 50%;
   transform: translateY(-50%);
   z-index: 1000;
   max-width: calc(100vw - 48px);
-  box-sizing: border-box;
 }
 
 @font-face {
