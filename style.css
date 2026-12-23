@@ -30,3 +30,7 @@ h2 {
 p {
     color: white;
 }
+
+@font-face {
+  font-family: "MSWUI98";
+  src: url("css/fonts/MSW98UI-Regular.woff2") format("woff2"),
