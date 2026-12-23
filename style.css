@@ -30,18 +30,3 @@ h2 {
 p {
     color: white;
 }
-
-.wrapper {
-    display: flex;
-    flex-direction: row;
-    
-}
-
-a {
-    text-decoration: none;
-    /* margin: 10px; */
-}
-
-a:hover p {
-    text-decoration: underline;
-}
