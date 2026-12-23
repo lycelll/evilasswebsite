@@ -33,7 +33,7 @@ p {
   font-family: 'MSW98UI';
 }
 
-.twitch {
+#twitch-embed {
   position: fixed;
   right: 0;
   top: 50%;
