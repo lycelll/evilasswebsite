@@ -34,8 +34,8 @@ p {
 }
 
 #twitch-embed {
-  position: absolute;
-  right: 20px;
+  position: fixed;
+  right: 80px;
   top: 50%;
   transform: translateY(-50%);
   z-index: 1000;
