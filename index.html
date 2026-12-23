@@ -20,14 +20,18 @@
     <p>huh</p>
     
 <!-- twitch nonsense -->
-<div class="twitch">
-  <div class="twitch-video">
-    <iframe
-      src="https://player.twitch.tv/?channel=lycell parent=lycell.live" height="480px" width="640px">
-    </iframe>
-  </div>
-</div>
+<!-- Add placeholder for Twitch embed -->
+<div id="twitch-embed"></div>
 
+<!-- Load Twitch embed -->
+<script src="https://player.twitch.tv/js/embed/v1.js"></script>
+
+<!-- Create Twitch.Player object. This renders in the placeholder div -->
+<script type="text/javascript">
+  new Twitch.Player("twitch-embed", {
+    channel: "lycell"
+  });
+</script>
     
 </body>
 </html>
