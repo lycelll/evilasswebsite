@@ -33,6 +33,13 @@ p {
   font-family: 'MSW98UI';
 }
 
+.twitch {
+  position: fixed;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1000;
+}
 
 @font-face {
   font-family: "MSW98UI";
