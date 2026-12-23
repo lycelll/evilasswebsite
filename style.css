@@ -41,8 +41,8 @@ p {
 
 .twitch .twitch-video iframe {
   position: absolute;
-  width: 100%;
-  height: 100%;
+  width: 50%;
+  height: 50%;
   top: 0;
 }
 
