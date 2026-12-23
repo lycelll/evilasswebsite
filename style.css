@@ -21,17 +21,17 @@ body {
 
 h1 {
   color: white;
-  font-family: 'MSW98UI', Arial, sans-serif;
+  font-family: 'MSW98UI';
 }
 
 h2 {
   color: white;
-  font-family: 'MSW98UI', Arial, sans-serif;
+  font-family: 'MSW98UI';
 }
 
 p {
   color: white;
-  font-family: 'MSW98UI', Arial, sans-serif;
+  font-family: 'MSW98UI';
 }
 
 @font-face {
