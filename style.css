@@ -48,16 +48,41 @@ p {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 12px; /* replaces <br> */
+  gap: 12px;
 }
 
 .btn {
   display: inline-flex;
   align-items: center;
   padding: 12px 20px;
-  text-decoration: none;
+  font-family: system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #1f2937;
+  border: 1px solid #111827;
   border-radius: 8px;
+  text-decoration: none;
   cursor: pointer;
+}
+
+.btn:hover {
+  filter: brightness(1.1);
+}
+
+.btn:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 2px;
+}
+
+.youtube {
+  background-color: #ff0000;
+  border-color: #cc0000;
+}
+
+.twitter {
+  background-color: #1da1f2;
+  border-color: #0d8ddb;
 }
 
 @font-face {
