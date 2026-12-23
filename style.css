@@ -44,6 +44,22 @@ p {
   max-width: calc(100vw - 48px);
 }
 
+.link-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px; /* replaces <br> */
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 12px 20px;
+  text-decoration: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
 @font-face {
   font-family: "MSW98UI";
   src: url("css/fonts/MSW98UI-Regular.woff2") format("woff2"),
