@@ -44,19 +44,6 @@ p {
   max-width: calc(100vw - 48px);
 }
 
- .button { 
-    background-color: #1c87c9;
-    border: none; 
-    color: white; 
-    padding: 20px 34px; 
-    text-align: center; 
-    text-decoration: none; 
-    display: inline-block; 
-    font-size: 20px; 
-    margin: 4px 2px; 
-    cursor: pointer; 
- } 
-
 @font-face {
   font-family: "MSW98UI";
   src: url("css/fonts/MSW98UI-Regular.woff2") format("woff2"),
