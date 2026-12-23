@@ -20,16 +20,17 @@
     <p>huh</p>
     
 <!-- twitch nonsense -->
-<!-- Add placeholder for Twitch embed -->
 <div id="twitch-embed"></div>
 
-<!-- Load Twitch embed -->
+<!-- Load the Twitch embed script -->
 <script src="https://player.twitch.tv/js/embed/v1.js"></script>
 
-<!-- Create Twitch.Player object. This renders in the placeholder div -->
+<!-- Create a Twitch.Player object. This will render within the placeholder div -->
 <script type="text/javascript">
   new Twitch.Player("twitch-embed", {
-    channel: "lycell"
+    channel: "lycell",
+    width: 640,
+    height: 480
   });
 </script>
     
