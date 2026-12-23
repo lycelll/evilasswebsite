@@ -19,29 +19,12 @@
     <h2>2</h2>
     <p>huh</p>
 
-    <style>
-  #twitch-player {
-    float: right;
-    margin: 0 0 16px 24px; /* space above text below, and 24px gap on the left */
-    max-width: 100%;
-  }
-    </style>
-    
-<script src= "https://player.twitch.tv/js/embed/v1.js"></script>
-<div id="<player div ID>"></div>
-<script type="text/javascript">
-  var options = {
-    width: 640px,
-    height: 480px,
-    channel: "798298748",
-    video: "<video ID>",
-    collection: "<collection ID>",
-    // only needed if your site is also embedded on embed.example.com and othersite.example.com
-    parent: ["embed.example.com", "othersite.example.com"]
-  };
-  var player = new Twitch.Player("<player div ID>", options);
-  player.setVolume(0.5);
-</script>
+<iframe
+    src="https://player.twitch.tv/lycell"
+    height="480px"
+    width="640px"
+    allowfullscreen>
+</iframe>
     
 </body>
 </html>
