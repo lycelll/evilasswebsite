@@ -28,10 +28,16 @@ h1 {
 
 h2 {
   color: white;
+  font-family: 'MSW98UI";
+  font-weight:normal;
+  font-style:normal;
 }
 
 p {
-    color: white;
+  color: white;
+  font-family: 'MSW98UI";
+  font-weight:normal;
+  font-style:normal;
 }
 
 @font-face {
