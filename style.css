@@ -21,12 +21,13 @@ body {
 h1 {
   color: white;
   font-family: 'MSW98UI';
-  font-size: 72px;
+  font-size: 56px;
 }
 
 h2 {
   color: white;
   font-family: 'MSW98UI';
+  font-size: 32px;
 }
 
 p {
